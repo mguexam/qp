@@ -3,21 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MGUMST — CoE Dashboard</title>
+  <title>MGUMST -- CoE Dashboard</title>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     html,body{height:100%;overflow:hidden;background:#1a237e}
-    .wrap{
+    /* Outer container clips anything above viewport */
+    .clip{
       position:fixed;
-      top:-60px;
-      left:0;right:0;
-      bottom:0;
+      top:0;left:0;right:0;bottom:0;
+      overflow:hidden;
     }
-    iframe{width:100%;height:calc(100% + 60px);border:none;display:block}
+    /* iframe pushed up so banner goes above the clip boundary */
+    iframe{
+      width:100%;
+      height:calc(100% + 36px);
+      border:none;
+      display:block;
+      margin-top:-36px;
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="clip">
     <iframe src="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec?page=coe" allowfullscreen></iframe>
   </div>
 </body>

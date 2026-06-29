@@ -6,8 +6,14 @@
   <title>MGUMST — Question Paper Portal</title>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    html,body{height:100%;overflow:hidden}
-    iframe{width:100%;height:100%;border:none;display:block}
+    html,body{height:100%;overflow:hidden;background:#1a237e}
+    .wrap{
+      position:fixed;
+      top:-40px;        /* push iframe up to hide banner */
+      left:0;right:0;
+      bottom:-40px;     /* compensate at bottom */
+    }
+    iframe{width:100%;height:calc(100% + 40px);border:none;display:block}
     .coe-link{
       position:fixed;top:10px;left:12px;z-index:9999;
       background:#fff;color:#1a237e;
@@ -22,6 +28,8 @@
 </head>
 <body>
   <a class="coe-link" href="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec?page=coe" target="_blank">&#128203; CoE Login</a>
-  <iframe src="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec" allowfullscreen></iframe>
+  <div class="wrap">
+    <iframe src="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec" allowfullscreen></iframe>
+  </div>
 </body>
 </html>

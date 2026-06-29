@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MGUMST — Question Paper Portal</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,sans-serif;background:#1a237e;min-height:100vh;display:flex;align-items:center;justify-content:center}
+    /* CoE link — top left, always visible */
+    .coe-link{
+      position:fixed;top:14px;left:16px;
+      background:#fff;color:#1a237e;
+      font-size:12px;font-weight:700;
+      padding:7px 14px;border-radius:4px;
+      text-decoration:none;
+      display:inline-flex;align-items:center;gap:6px;
+      box-shadow:0 2px 8px rgba(0,0,0,.2);
+      z-index:999;
+    }
+    .coe-link:hover{background:#e8eaf6;}
+    /* Main card */
+    .card{background:#fff;border-radius:10px;padding:40px 44px;max-width:420px;width:90%;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.3)}
+    .univ{font-size:11px;font-weight:700;color:#1a237e;letter-spacing:.4px;margin-bottom:8px}
+    h1{font-size:18px;color:#1a237e;margin-bottom:4px}
+    .sub{font-size:12px;color:#888;margin-bottom:26px}
+    .spinner{width:42px;height:42px;border:4px solid #e8eaf6;border-top-color:#1a237e;border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 16px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .msg{font-size:13px;color:#555;margin-bottom:18px;line-height:1.6}
+    .btn{display:inline-block;padding:10px 24px;background:#1a237e;color:#fff;border-radius:5px;text-decoration:none;font-size:13px;font-weight:700}
+    .btn:hover{background:#283593}
+    .footer{margin-top:18px;font-size:11px;color:#aaa}
+  </style>
+</head>
+<body>
+
+  <!-- CoE Login — always visible top left -->
+  <a class="coe-link" href="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec?page=coe" target="_blank">&#128203; CoE Login</a>
+
+  <div class="card">
+    <div class="univ">MAHATMA GANDHI UNIVERSITY OF MEDICAL SCIENCES &amp; TECHNOLOGY, JAIPUR</div>
+    <h1>Question Paper Portal</h1>
+    <div class="sub">Controller of Examinations</div>
+    <div class="spinner"></div>
+    <p class="msg">Redirecting to the secure Question Paper Submission Portal&hellip;</p>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec">Click here if not redirected</a>
+    <div class="footer">exam@mgumst.org &nbsp;|&nbsp; mgumst.ac.in</div>
+  </div>
+
+  <script>
+    /* Redirect after 3 seconds */
+    setTimeout(function(){
+      window.location.href = 'https://script.google.com/macros/s/AKfycbyhxtfmqZTHr3RrMKpwey0rO4vkW1Y2ZIWmVMIgFXAQBEwKdbElUpfk09aFGhQSraGcEA/exec';
+    }, 3000);
+  </script>
+</body>
+</html>
